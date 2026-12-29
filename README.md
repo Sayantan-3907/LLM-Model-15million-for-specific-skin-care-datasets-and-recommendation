@@ -1,6 +1,8 @@
 # DermaGPT
 
-A minimal ~15.8M-parameter decoder-only Transformer (mini-GPT) built and trained from scratch in PyTorch for domain-specific skincare text generation and instruction-following experiments.
+A minimal 15.8M-parameter decoder-only Transformer (mini-GPT) built and trained from scratch in PyTorch for domain-specific skincare text generation and instruction-following experiments.
+I got the idea from a relative honestly and the implementation has been limited to 15.8 Million so that I get the an idea on how to train a bigger parameter LLM 
+for future projects
 
 This project implements the full LLM training pipeline locally on a single laptop GPU (NVIDIA RTX 5060, 8GB VRAM): custom BPE tokenization, modern Transformer architecture, next-token pre-training, and supervised fine-tuning (SFT) with prompt loss masking.
 
