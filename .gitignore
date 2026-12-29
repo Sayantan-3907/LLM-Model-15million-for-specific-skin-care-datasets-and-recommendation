@@ -1,0 +1,35 @@
+---
+
+### `.gitignore`
+
+```gitignore
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Model checkpoints & weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Generated tokenizer & datasets
+tokenizer.json
+data/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment & logs
+.env
+*.log
