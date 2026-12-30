@@ -31,7 +31,7 @@ This project implements the full LLM training pipeline locally on a single lapto
 ├── tokenizer.py              # Trains the custom 4,096-vocab BPE tokenizer
 ├── model.py                  # DermaGPT Transformer architecture in PyTorch
 ├── pretrain.py               # Stage 1: Next-token pre-training
-├── make_instruct_data.py     # Generates starter skincare Q&A dataset
+├── instructdata.py     # Generates starter skincare Q&A dataset
 ├── finetune.py               # Stage 2: Supervised fine-tuning with prompt masking
 ├── chat.py                   # Interactive CLI inference script
 └── .gitignore
@@ -70,10 +70,10 @@ python preparedata.py
 # 2. Train the custom BPE tokenizer (outputs tokenizer.json)
 python tokenizer.py
 
-# 3. Pre-train the base model (outputs derma_pretrained.pt)
+# 3. Pretrain the base model (outputs derma_pretrained.pt)
 python pretrain.py
 
-# 4. Generate instruction-tuning data (outputs data/instruct.jsonl)
+# 4. Generate instruction tuning data (outputs data/instruct.jsonl)
 python make_instruct_data.py
 
 # 5. Fine-tune for chat format (outputs derma_chat.pt)
